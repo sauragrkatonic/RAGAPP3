@@ -1,0 +1,25 @@
+# Core
+streamlit
+numpy
+pandas
+Pillow
+reportlab
+
+# Transformers + HuggingFace models
+transformers
+torch
+torchvision
+torchaudio
+
+# PDF parsing
+pymupdf
+
+# Pinecone
+pinecone-client[grpc]
+
+# Google Generative AI
+google-generativeai
+google-cloud-aiplatform
+
+# Optional but recommended for safety
+protobuf<5
